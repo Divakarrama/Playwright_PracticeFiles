@@ -17,4 +17,4 @@ def test_dAprroach2(page:Page):
     page.locator("#downloadButton").click()
     page.wait_for_timeout(5000)  # Wait for the download to complete
     if os.path.exists("d1.xlsx"):
-        print("File downloaded successfully")
+        print("File downloaded successfully into current directory")
