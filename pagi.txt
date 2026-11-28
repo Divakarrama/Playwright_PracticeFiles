@@ -1,0 +1,11 @@
+
+Alice Johnson	Female	Sophomore	Texas	Mathematics	Debate Team
+Bob Williams	Male	Freshman	Florida	Physics	Soccer
+Daniel Martinez	Male	Freshman	Nevada	Political Science	Football
+Alice Johnson	Female	Sophomore	Texas	Mathematics	Debate Team
+Bob Williams	Male	Freshman	Florida	Physics	Soccer
+Daniel Martinez	Male	Freshman	Nevada	Political Science	Football
+John Doe	Male	Senior	California	Computer Science	Basketball
+Michael Davis	Male	Junior	Georgia	Chemistry	Drama
+Olivia Wilson	Female	Sophomore	Ohio	English	Swimming
+Sophia Anderson	Female	Senior	Arizona	History	Dance Club
